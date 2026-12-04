@@ -2910,8 +2910,8 @@
     <script>
         /* ============ unique-device visitor counter ============ */
         (function () {
-            const NS = 'souravdev-portfolio', KEY = 'unique-visitors';
-            const BASE = 'https://api.counterapi.dev/v1/' + NS + '/' + KEY;
+            const NS = 'my-website-kec-pages-dev', KEY = 'unique-visitors';
+            const BASE = 'https://abacus.jasoncameron.dev';
             const FLAG = 'pf_visited_v1', CACHE = 'pf_visitor_count_v1';
             const box = document.getElementById('visitors');
             const out = document.getElementById('visitorCount');
@@ -2946,11 +2946,11 @@
                 const ctl = new AbortController();
                 const t = setTimeout(() => ctl.abort(), 8000);
                 try {
-                    const r = await fetch(BASE + path, { signal: ctl.signal });
+                    const r = await fetch(BASE + '/' + path + '/' + NS + '/' + KEY, { signal: ctl.signal });
                     if (!r.ok) throw new Error(r.status);
                     const j = await r.json();
-                    if (typeof j.count !== 'number') throw new Error('bad data');
-                    return j.count;
+                    if (typeof j.value !== 'number') throw new Error('bad data');
+                    return j.value;
                 } finally { clearTimeout(t); }
             }
 
@@ -2958,7 +2958,7 @@
                 try {
                     // new device => +1 (flag saved only after success); returning device => read only
                     const first = !seen();
-                    const n = await api(first ? '/up' : '/');
+                    const n = await api(first ? 'hit' : 'get');
                     if (first) markSeen();
                     try { localStorage.setItem(CACHE, String(n)); } catch (e) { }
                     animate(n);
