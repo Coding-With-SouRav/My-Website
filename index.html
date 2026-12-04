@@ -515,6 +515,17 @@
             position: relative;
             padding-bottom: 3px;
             transition: color .2s;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 1120px) {
+            nav.links {
+                gap: 16px;
+            }
+
+            .clock {
+                display: none;
+            }
         }
 
         nav.links a:hover,
@@ -1692,10 +1703,21 @@
             visibility: hidden;
         }
 
-        .hm-d[data-l="1"] { background: var(--hm-1); }
-        .hm-d[data-l="2"] { background: var(--hm-2); }
-        .hm-d[data-l="3"] { background: var(--hm-3); }
-        .hm-d[data-l="4"] { background: var(--hm-4); }
+        .hm-d[data-l="1"] {
+            background: var(--hm-1);
+        }
+
+        .hm-d[data-l="2"] {
+            background: var(--hm-2);
+        }
+
+        .hm-d[data-l="3"] {
+            background: var(--hm-3);
+        }
+
+        .hm-d[data-l="4"] {
+            background: var(--hm-4);
+        }
 
         .hm-grid .hm-d:hover {
             outline: 1px solid var(--text);
@@ -2284,7 +2306,7 @@
             <a href="#projects">Projects</a>
             <a href="#activity">Activity</a>
             <a href="#education">Education</a>
-                <a href="#certificates">Certificates</a>
+            <a href="#certificates">Certificates</a>
             <a href="#hobbies">Hobbies</a>
             <a href="#contact">Contact</a>
         </div>
@@ -2629,12 +2651,16 @@
                         </div>
                     </div>
                     <div class="hm-scroll">
-                        <div class="hm-board"><div class="hm-months"></div><div class="hm-grid"></div></div>
+                        <div class="hm-board">
+                            <div class="hm-months"></div>
+                            <div class="hm-grid"></div>
+                        </div>
                     </div>
                     <div class="hm-foot">
                         <span class="hm-status">Loading…</span>
                         <span class="hm-legend">Less
-                            <i class="hm-d"></i><i class="hm-d" data-l="1"></i><i class="hm-d" data-l="2"></i><i class="hm-d" data-l="3"></i><i class="hm-d" data-l="4"></i>
+                            <i class="hm-d"></i><i class="hm-d" data-l="1"></i><i class="hm-d" data-l="2"></i><i
+                                class="hm-d" data-l="3"></i><i class="hm-d" data-l="4"></i>
                             More</span>
                         <button class="hm-refresh" type="button">Refresh</button>
                     </div>
@@ -2651,12 +2677,16 @@
                         </div>
                     </div>
                     <div class="hm-scroll">
-                        <div class="hm-board"><div class="hm-months"></div><div class="hm-grid"></div></div>
+                        <div class="hm-board">
+                            <div class="hm-months"></div>
+                            <div class="hm-grid"></div>
+                        </div>
                     </div>
                     <div class="hm-foot">
                         <span class="hm-status">Loading…</span>
                         <span class="hm-legend">Less
-                            <i class="hm-d"></i><i class="hm-d" data-l="1"></i><i class="hm-d" data-l="2"></i><i class="hm-d" data-l="3"></i><i class="hm-d" data-l="4"></i>
+                            <i class="hm-d"></i><i class="hm-d" data-l="1"></i><i class="hm-d" data-l="2"></i><i
+                                class="hm-d" data-l="3"></i><i class="hm-d" data-l="4"></i>
                             More</span>
                         <button class="hm-refresh" type="button">Refresh</button>
                     </div>
@@ -2704,30 +2734,41 @@
             </div>
             <div class="cert-list reveal">
                 <div class="cert-card">
-                    <a class="cert-thumb" href="assets/data-science-internship-certificate.pdf" target="_blank" rel="noopener" aria-label="Open Data Science Intern — 3-Month Virtual Internship certificate">
-                        <img src="assets/data-science-internship-certificate.png" alt="Unified Mentor Data Science internship certificate" loading="lazy" />
+                    <a class="cert-thumb" href="assets/data-science-internship-certificate.pdf" target="_blank"
+                        rel="noopener" aria-label="Open Data Science Intern — 3-Month Virtual Internship certificate">
+                        <img src="assets/data-science-internship-certificate.png"
+                            alt="Unified Mentor Data Science internship certificate" loading="lazy" />
                     </a>
                     <div class="cert-info">
                         <div class="t-date">Aug 2026 — Nov 2026 · Unified Mentor</div>
                         <h4>Data Science Intern — 3-Month Virtual Internship</h4>
-                        <p>Successfully completed a 3-month virtual Data Science internship at Unified Mentor Private Limited. Issued 05/11/26.</p>
+                        <p>Successfully completed a 3-month virtual Data Science internship at Unified Mentor Private
+                            Limited. Issued 05/11/26.</p>
                         <div class="cert-actions">
-                            <a class="btn primary" href="assets/data-science-internship-certificate.pdf" target="_blank" rel="noopener">View</a>
-                            <a class="btn" href="assets/data-science-internship-certificate.pdf" download="Sourav-Bhattacharya-Data-Science-Internship-Certificate.pdf">Download PDF</a>
+                            <a class="btn primary" href="assets/data-science-internship-certificate.pdf" target="_blank"
+                                rel="noopener">View</a>
+                            <a class="btn" href="assets/data-science-internship-certificate.pdf"
+                                download="Sourav-Bhattacharya-Data-Science-Internship-Certificate.pdf">Download PDF</a>
                         </div>
                     </div>
                 </div>
                 <div class="cert-card">
-                    <a class="cert-thumb" href="assets/generative-ai-for-beginners-certificate.pdf" target="_blank" rel="noopener" aria-label="Open Generative AI for Beginners certificate">
-                        <img src="assets/generative-ai-for-beginners-certificate.png" alt="Simplilearn Generative AI for Beginners certificate" loading="lazy" />
+                    <a class="cert-thumb" href="assets/generative-ai-for-beginners-certificate.pdf" target="_blank"
+                        rel="noopener" aria-label="Open Generative AI for Beginners certificate">
+                        <img src="assets/generative-ai-for-beginners-certificate.png"
+                            alt="Simplilearn Generative AI for Beginners certificate" loading="lazy" />
                     </a>
                     <div class="cert-info">
                         <div class="t-date">Aug 2025 · Simplilearn SkillUP</div>
                         <h4>Generative AI for Beginners</h4>
-                        <p>Completed the online course Generative AI for Beginners. Issued 22nd August 2025, certificate code 8835808.</p>
+                        <p>Completed the online course Generative AI for Beginners. Issued 22nd August 2025, certificate
+                            code 8835808.</p>
                         <div class="cert-actions">
-                            <a class="btn primary" href="assets/generative-ai-for-beginners-certificate.pdf" target="_blank" rel="noopener">View</a>
-                            <a class="btn" href="assets/generative-ai-for-beginners-certificate.pdf" download="Sourav-Bhattacharya-Generative-AI-for-Beginners-Certificate.pdf">Download PDF</a>
+                            <a class="btn primary" href="assets/generative-ai-for-beginners-certificate.pdf"
+                                target="_blank" rel="noopener">View</a>
+                            <a class="btn" href="assets/generative-ai-for-beginners-certificate.pdf"
+                                download="Sourav-Bhattacharya-Generative-AI-for-Beginners-Certificate.pdf">Download
+                                PDF</a>
                         </div>
                     </div>
                 </div>
